@@ -1,0 +1,17 @@
+[project]
+name = "goit-py-web-hw-13"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "kikos7411-cel",email = "kikos7411@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "aiohttp (>=3.13.3,<4.0.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
